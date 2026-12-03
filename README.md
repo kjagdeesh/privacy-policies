@@ -6,7 +6,7 @@ A central repository for hosting and maintaining privacy policies for my mobile 
 
 | Application | Privacy Policy |
 |---|---|
-| Logic Loop | [View Privacy Policy](https://kjagdeesh.github.io/app-privacy-policies/logic-loop/) |
+| Logic Loop | [View Privacy Policy](https://kjagdeesh.github.io/privacy-policies/LogicLoop/) |
 
 ## Purpose
 

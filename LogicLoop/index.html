@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Logic Loop, a puzzle game.">
+  <meta name="theme-color" content="#43228d">
+  <title>Privacy Policy | Logic Loop</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #211a35;
+      --muted: #605b70;
+      --purple: #43228d;
+      --violet: #7651d7;
+      --surface: #ffffff;
+      --page: #f7f5fc;
+      --line: #e5e0ef;
+      --shadow: 0 16px 45px rgba(48, 25, 104, .13);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    a { color: #5231aa; text-underline-offset: 3px; }
+    a:hover { color: #2e176d; }
+    .skip-link { position: absolute; left: -999px; top: auto; }
+    .skip-link:focus { left: 1rem; top: 1rem; z-index: 10; padding: .65rem 1rem; border-radius: .4rem; background: #fff; }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      min-height: 300px;
+      padding: clamp(1.25rem, 4vw, 3.5rem) 1.25rem;
+      color: #fff;
+      background: #43228d;
+      isolation: isolate;
+      display: grid;
+      align-items: center;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background: linear-gradient(90deg, rgba(36, 15, 95, .93) 0%, rgba(64, 27, 146, .78) 43%, rgba(78, 43, 157, .25) 100%), url("app-banner.png") center / cover;
+    }
+    .hero__content { width: min(100%, 1060px); margin: 0 auto; }
+    .brand { display: flex; gap: 1rem; align-items: center; }
+    .brand img { width: 70px; height: 70px; border-radius: 18px; box-shadow: 0 8px 24px rgba(0, 0, 0, .26); }
+    .eyebrow { margin: 0; color: #e8dfff; font-weight: 700; letter-spacing: .09em; font-size: .76rem; text-transform: uppercase; }
+    h1, h2 { line-height: 1.18; }
+    h1 { margin: .16rem 0 0; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: -.035em; }
+    .hero__intro { max-width: 600px; margin: 1.4rem 0 0; font-size: 1.08rem; }
+    .updated { margin: .9rem 0 0; color: #eee9ff; font-size: .92rem; }
+
+    main { width: min(100% - 2rem, 900px); margin: -2.5rem auto 3rem; position: relative; }
+    .summary, article { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }
+    .summary { padding: 1.25rem; }
+    .summary h2 { margin: 0 0 .75rem; font-size: 1.1rem; }
+    .summary ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; padding: 0; margin: 0; list-style: none; }
+    .summary li { padding: .8rem; border-radius: 12px; background: #f3effc; color: #392969; font-weight: 650; font-size: .94rem; }
+    article { margin-top: 1.25rem; padding: clamp(1.3rem, 4vw, 3rem); }
+    section + section { margin-top: 2.3rem; padding-top: 2.2rem; border-top: 1px solid var(--line); }
+    h2 { margin: 0 0 .7rem; font-size: clamp(1.3rem, 3vw, 1.65rem); letter-spacing: -.02em; }
+    p { margin: .7rem 0 0; }
+    footer { width: min(100% - 2rem, 900px); margin: 0 auto 2.5rem; color: var(--muted); font-size: .9rem; text-align: center; }
+    footer img { width: 24px; height: 24px; vertical-align: middle; margin-right: .35rem; border-radius: 6px; }
+
+    @media (max-width: 640px) {
+      .hero { min-height: 265px; }
+      .hero::before { background: linear-gradient(90deg, rgba(36, 15, 95, .94), rgba(64, 27, 146, .78)), url("app-banner.png") 68% center / cover; }
+      .brand img { width: 58px; height: 58px; border-radius: 15px; }
+      .summary ul { grid-template-columns: 1fr; }
+      main { margin-top: -1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#policy">Skip to privacy policy</a>
+  <header class="hero">
+    <div class="hero__content">
+      <div class="brand">
+        <img src="app-logo.png" alt="Logic Loop app icon">
+        <div>
+          <p class="eyebrow">Logic Loop</p>
+          <h1>Privacy Policy</h1>
+        </div>
+      </div>
+      <p class="hero__intro">Your progress is yours. Logic Loop is designed to be enjoyed without an account, advertising, analytics, or a server collecting your game data.</p>
+      <p class="updated">Last updated: December 1, 2026</p>
+    </div>
+  </header>
+
+  <main id="policy">
+    <aside class="summary" aria-labelledby="summary-title">
+      <h2 id="summary-title">At a glance</h2>
+      <ul>
+        <li>No account is required.</li>
+        <li>No ads or analytics are included.</li>
+        <li>Progress and settings stay on your device.</li>
+      </ul>
+    </aside>
+
+    <article>
+      <section>
+        <h2>Overview</h2>
+        <p>Logic Loop is a puzzle app. This policy explains how the current version of the app handles information.</p>
+      </section>
+
+      <section>
+        <h2>Information stored on your device</h2>
+        <p>Logic Loop stores game progress, puzzle actions, completion times, daily challenge history, and settings such as appearance, animation, and haptic feedback on your device. This information lets the app restore your games and show your progress. Puzzle answers and moves may be saved as part of that progress.</p>
+        <p>Logic Loop does not require an account. The app does not send your puzzle progress or settings to a Logic Loop server, and it does not include advertising or analytics services.</p>
+      </section>
+
+      <section>
+        <h2>Device backup and third-party links</h2>
+        <p>If device backup is enabled, your operating system may include app data in a backup. Backup and restore are controlled by your device settings and your operating system or backup provider. On Android, app backup is enabled in the app configuration.</p>
+        <p>The app links to this policy on GitHub. When you open that link, GitHub and your browser may receive information such as your IP address and handle it under their own privacy policies. Logic Loop does not control those services.</p>
+      </section>
+
+      <section>
+        <h2>Haptic feedback</h2>
+        <p>If you enable haptic feedback in Settings, Logic Loop uses your device's vibration or haptic capability for game feedback. You can turn this off at any time in the app.</p>
+      </section>
+
+      <section>
+        <h2>Removing data</h2>
+        <p>You can remove locally stored app data through your device's app settings or by uninstalling the app. Device backups may retain a copy until you remove or replace it using your backup provider's controls.</p>
+      </section>
+
+      <section>
+        <h2>Changes to this policy</h2>
+        <p>If Logic Loop's data practices change, this policy will be updated and the date at the top of this page will be revised.</p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>For questions about this policy, please <a href="https://github.com/kjagdeesh/LogicLoop/issues">open an issue in the Logic Loop repository</a>.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <img src="app-logo.png" alt="" aria-hidden="true"> Logic Loop &middot; Think. Solve. Repeat.
+  </footer>
+</body>
+</html>
